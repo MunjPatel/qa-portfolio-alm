@@ -1,0 +1,14 @@
+{
+  "n_scenarios": 500,
+  "pv_liabilities": 85.91636581053034,
+  "assets0": 92.78967507537277,
+  "funded0": 1.08,
+  "surplus_p5": 8.483389110363754,
+  "surplus_p50": 40.10532598655759,
+  "surplus_p95": 76.41541712103273,
+  "prob_underfunded": 0.012,
+  "strat_sharpe": 0.6941080183916576,
+  "b6040_sharpe": 0.7141764940010471,
+  "active_ann": -0.010033901900194748,
+  "brinson_total_active": -0.019826372487452244
+}
