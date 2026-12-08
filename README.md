@@ -11,4 +11,7 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://portfolio-alm.streamlit.app/](https://portfolio-alm.streamlit.app/)
 Committed artifacts under `outputs/` power the demo dashboard.
